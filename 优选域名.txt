@@ -1,7 +1,7 @@
-saas.sin.fan#美国-21.4MB/s-电信-优选
-cf.877774.xyz#美国-23.3MB/s-三网-优选
-cloudflare.182682.xyz#美国-22.08MB/s-三网-优选
-blog.cloudflare.182682.xyz#美国-25.89MB/s-境外-优选
-cf.vvhan.com#美国-22.8MB/s-三网-优选
-bestcf.030101.xyz#美国-21.85MB/s-三网-优选
-cf-cname.xingpingcn.top#美国-20.16MB/s-三网-优选
+saas.sin.fan#美国-20.76MB/s-电信-优选
+cf.877774.xyz#美国-20.56MB/s-三网-优选
+cloudflare.182682.xyz#美国-21.85MB/s-三网-优选
+blog.cloudflare.182682.xyz#美国-13.19MB/s-境外-优选
+cf.vvhan.com#美国-24.97MB/s-三网-优选
+bestcf.030101.xyz#美国-23.56MB/s-三网-优选
+cf-cname.xingpingcn.top#美国-11.72MB/s-三网-优选
