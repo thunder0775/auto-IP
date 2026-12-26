@@ -1,7 +1,7 @@
-saas.sin.fan#美国-16.38MB/s-三网-域名
+saas.sin.fan#美国-21.85MB/s-三网-域名
 cf.877774.xyz#美国-21.85MB/s-三网-域名
 cloudflare.182682.xyz#美国-21.85MB/s-三网-域名
-blog.cloudflare.182682.xyz#美国-21.85MB/s-境外-域名
+blog.cloudflare.182682.xyz#美国-16.38MB/s-境外-域名
 cf.vvhan.com#美国-21.85MB/s-三网-域名
 bestcf.030101.xyz#美国-21.85MB/s-三网-域名
-cf-cname.xingpingcn.top#美国-21.85MB/s-三网-域名
+cf-cname.xingpingcn.top#美国-5.46MB/s-三网-域名
